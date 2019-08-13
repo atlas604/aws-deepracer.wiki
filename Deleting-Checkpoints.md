@@ -1,0 +1,1 @@
+`sudo rm -R ~/deepracer-for-dummies/docker/volumes/robo/checkpoint/checkpoint`
