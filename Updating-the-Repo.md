@@ -1,0 +1,1 @@
+`git clone --recurse-submodules https://github.com/crr0004/deepracer.git`
